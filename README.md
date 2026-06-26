@@ -101,7 +101,7 @@ The Power BI dashboard provides insights into:
 - Customer Analysis
 - Country-wise Revenue
 
-![Ecommerce_Sales_Analysis_Dashboard](Images/Dashboard_image.png)
+![Ecommerce_Sales_Analysis_Dashboard](Images/Dashboard.png)
 
 ---
 
@@ -126,7 +126,7 @@ Ecommerce_Sales_Analysis
 │   └── Ecommerce_sales_analysis.pbix
 │
 ├── Images
-│   └── dashboard_image.png
+│   └── Dashboard.png
 │
 └── Reports
     └── Ecommerce_sales_analysis_Report.pdf
@@ -139,7 +139,7 @@ Ecommerce_Sales_Analysis
 
 1. Clone Repository
 ```bash
-git clone (https://github.com/vasundhara-analytics/ecommerce-sales-analysis.git)
+git clone https://github.com/vasundhara-analytics/ecommerce-sales-analysis.git
 ```
 2. Load CSV and Run Python Notebook
 ```bash
