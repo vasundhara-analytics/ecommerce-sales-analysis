@@ -1,5 +1,5 @@
 
-# 🛒 E-commerce Business Analysis
+# 🛒 E-commerce Sales Analysis
 _End-to-end business analysis project using Python, PostgreSQL, and Power BI._
 
 ---
@@ -101,7 +101,7 @@ The Power BI dashboard provides insights into:
 - Customer Analysis
 - Country-wise Revenue
 
-![Ecommerce_Sales_Analysis_Dashboard](Images/dashboard_image.png)
+![Ecommerce_Sales_Analysis_Dashboard](Images/Dashboard_image.png)
 
 ---
 
@@ -139,7 +139,7 @@ Ecommerce_Sales_Analysis
 
 1. Clone Repository
 ```bash
-git clone <your-github-link>
+git clone (https://github.com/vasundhara-analytics/ecommerce-sales-analysis.git)
 ```
 2. Load CSV and Run Python Notebook
 ```bash
